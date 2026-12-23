@@ -20,3 +20,8 @@ Typical Response Time: Within 1–3 business days
 Common Questions
 Where is my data saved? All data is stored locally on your device. We do not have access to your information.
 How do I remove my data? You can delete individual items directly in the app or uninstall Wise Tayo to clear all local data.
+
+# Wise Tayo
+
+* [Support](support)
+* [Privacy Policy](privacy)
